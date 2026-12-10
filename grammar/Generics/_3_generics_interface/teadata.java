@@ -1,4 +1,4 @@
-package Generics._3;
+package Generics._3_generics_interface;
 
 import java.util.ArrayList;
 

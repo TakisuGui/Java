@@ -1,4 +1,4 @@
-package Generics._2;
+package Generics._2_generics_class;
 
 public class _2 {
     static void main() {

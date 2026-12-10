@@ -1,4 +1,4 @@
-package Generics._2;
+package Generics._2_generics_class;
 
 class Myarraylist<T> {
     private Object[] arr = new Object[10];
