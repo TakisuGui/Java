@@ -1,4 +1,4 @@
-package API._4String_Builder_StringJoiner;
+package API._4_String_Builder_StringJoiner;
 
 import java.util.StringJoiner;
 
