@@ -65,5 +65,4 @@ public class test {
     abstract class Animal {
     public abstract void run();
     }
-
 }
