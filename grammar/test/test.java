@@ -1,26 +1,22 @@
 package test;
 
+import java.util.ArrayList;
+import java.util.List;
 import java.util.Scanner;
 
 public class test {
-    public String convert(String s, int numRows) {
-        if (numRows==1 || numRows>=s.length()) return s;
+    class Solution {
+        public boolean isSubsequence(String s, String t) {
+            int n=s.length(),m=t.length();
+            int i=0;
 
-        StringBuilder [] rows = new StringBuilder[numRows];
-        int row=0; int dir=1;
+            for(int j=0;j<m;j++)
+            {
+                if(s.charAt(i)==t.charAt(j)) i++;
+                if(i==n-1) break;
+            }
 
-        for(char c : s.toCharArray())
-        {
-            rows[row].append(c);
-
-            if(row==0) dir=1;
-            else if(row==numRows-1) dir=-1;
-
-            row+=dir;
+            return i==n-1;
         }
-
-        StringBuilder sb=new StringBuilder();
-        for(StringBuilder ss : rows) sb.append(ss);
-        return sb.toString();
     }
 }
