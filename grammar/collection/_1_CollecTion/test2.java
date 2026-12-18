@@ -3,6 +3,7 @@ package collection._1_CollecTion;
 import java.util.ArrayList;
 import java.util.Collection;
 import java.util.Iterator;
+import java.util.function.Consumer;
 
 public class test2 {
     public static void main(String[] args) {
