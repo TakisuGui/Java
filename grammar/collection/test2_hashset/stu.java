@@ -1,8 +1,8 @@
-package collection._3_set_hashset;
+package collection.test2_hashset;
 
 import java.util.Objects;
 
-public class stu
+public class stu implements Comparable<stu>
 {
     int age; double height; String name;
 
@@ -58,5 +58,12 @@ public class stu
     @Override
     public int hashCode() {
         return Objects.hash(age, height, name);
+    }
+
+
+
+    @Override
+    public int compareTo(stu o) {
+        return this.age-o.age;
     }
 }

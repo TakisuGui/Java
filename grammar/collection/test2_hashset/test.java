@@ -1,4 +1,4 @@
-package collection._3_set_hashset;
+package collection.test2_hashset;
 
 import java.util.HashSet;
 import java.util.Set;
