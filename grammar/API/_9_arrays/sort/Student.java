@@ -14,6 +14,9 @@ public class Student implements Comparable<Student> {
         this.age = age;
     }
 
+    public Student(String 张三, double v) {
+    }
+
     public String getName() { return name; }
 
     public void setName(String name) { this.name = name; }
