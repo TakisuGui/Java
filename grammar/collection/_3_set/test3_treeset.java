@@ -1,9 +1,8 @@
 package collection._3_set;
 
-import collection.test2_hashset.stu;
+import collection._3_set.test2_hashset.stu;
 
 import java.util.Comparator;
-import java.util.HashSet;
 import java.util.Set;
 import java.util.TreeSet;
 
