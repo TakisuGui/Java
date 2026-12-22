@@ -1,4 +1,4 @@
-package map;
+package map._1_maP;
 
 import java.util.*;
 

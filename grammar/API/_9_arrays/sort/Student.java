@@ -1,5 +1,7 @@
 package API._9_arrays.sort;
 
+import java.util.Objects;
+
 public class Student implements Comparable<Student> {
     private String name;
     private double height;
@@ -55,5 +57,17 @@ public class Student implements Comparable<Student> {
                 ", height=" + height +
                 ", age=" + age +
                 '}';
+    }
+
+    @Override
+    public boolean equals(Object o) {
+        if (o == null || getClass() != o.getClass()) return false;
+        Student student = (Student) o;
+        return Double.compare(height, student.height) == 0 && age == student.age && Objects.equals(name, student.name);
+    }
+
+    @Override
+    public int hashCode() {
+        return Objects.hash(name, height, age);
     }
 }

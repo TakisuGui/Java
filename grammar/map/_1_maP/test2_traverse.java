@@ -1,8 +1,9 @@
-package map;
+package map._1_maP;
 
 import java.util.HashMap;
 import java.util.Map;
 import java.util.Set;
+import java.util.function.BiConsumer;
 
 public class test2_traverse {
     public static void main(String[] args) {
@@ -26,5 +27,24 @@ public class test2_traverse {
             double value = map.get(key);
             System.out.println(key + "=====>" + value);
         }
+
+        // 调用Map集合提供entrySet方法，把Map集合转换成键值对类型的Set集合
+        Set<Map.Entry<String, Double>> entries = map.entrySet();
+        for (Map.Entry<String, Double> entry : entries) {
+            String key = entry.getKey();
+            double value = entry.getValue();
+            System.out.println(key + "---->" + value);
+        }
+
+        map.forEach((k, v) -> {
+            System.out.println(k + "--->" + v);
+        });
+
+        map.forEach(new BiConsumer<String, Double>() {
+            @Override
+            public void accept(String k, Double v) {
+                System.out.println(k + "---->" + v);
+            }
+        });
     }
 }

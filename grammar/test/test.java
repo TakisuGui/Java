@@ -9,16 +9,19 @@ public class test {
 }
 
 class Solution {
-    public List<List<String>> groupAnagrams(String[] strs) {
-        HashMap<String,List<String>> has=new HashMap<>();
-        for(String ss : strs)
+    public List<String> summaryRanges(int[] nums) {
+        List<String> ans=new ArrayList<>();
+        for(int i=0;i<nums.length;)
         {
-            char[] s=ss.toCharArray();
-            Arrays.sort(s);
-            String cur=new String(s);
-            has.computeIfAbsent(cur, k -> new ArrayList<>())
-                    .add(ss);
+            int cur=nums[i];
+            while(i!=nums.length-1 && nums[i+1]==cur+1)
+            {
+                i++;
+            }
+            if(cur!=i)ans.add(cur+"->"+i);
+            else ans.add(String.valueOf(i));
+            i++;
         }
-        return new ArrayList<>(has.values());
+        return ans;
     }
 }
