@@ -1,10 +1,9 @@
 package Stream;
 
 import java.util.*;
-import java.util.stream.Collectors;
 import java.util.stream.Stream;
 
-public class test2 {
+public class test2_Stream_Creation {
     public static void main(String[] args) {
         // 1、获取List集合的Stream流
         List<String> names = new ArrayList<>();

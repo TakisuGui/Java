@@ -8,7 +8,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.stream.Collectors;
 
-public class test4 {
+public class test4_Terminal_Operations {
     public static void main(String[] args) {
 
         List<Student> students = new ArrayList<>();

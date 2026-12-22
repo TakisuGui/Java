@@ -5,7 +5,7 @@ import API._9_arrays.sort.Student;
 import java.util.*;
 import java.util.stream.Stream;
 
-public class test3 {
+public class test3_Intermediate_Operations {
     public static void main(String[] args) {
         List<Double> scores = new ArrayList<>();
         Collections.addAll(scores, 88.5, 100.0, 60.0, 99.0, 9.5, 99.6, 25.0);
