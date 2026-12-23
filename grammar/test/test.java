@@ -9,19 +9,24 @@ public class test {
 }
 
 class Solution {
-    public List<String> summaryRanges(int[] nums) {
-        List<String> ans=new ArrayList<>();
-        for(int i=0;i<nums.length;)
+    public String simplifyPath(String path) {
+        String[] parts = path.split("/");
+        Deque<String> st=new ArrayDeque<>();
+
+        for(String part : parts)
         {
-            int cur=nums[i];
-            while(i!=nums.length-1 && nums[i+1]==cur+1)
+            if(part.isEmpty()||part.equals(".")) continue;
+            else if(part.equals(".."))
             {
-                i++;
+                if(!st.isEmpty()) st.pollLast();
             }
-            if(cur!=i)ans.add(cur+"->"+i);
-            else ans.add(String.valueOf(i));
-            i++;
+            else st.addLast(part);
         }
-        return ans;
+        StringBuilder sb = new StringBuilder();
+        for(String d : st)
+        {
+            sb.append("/").append(d);
+        }
+        return sb.length() == 0 ? "/" : sb.toString();
     }
 }
