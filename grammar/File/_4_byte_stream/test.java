@@ -16,5 +16,13 @@ public class test {
 
         int b2 = is.read();
         System.out.println((char) b2);
+
+        // 3、使用循环改造上述代码
+        int b; // 用于记住读取的字节。
+        while ((b = is.read()) != -1){
+            System.out.print((char) b);
+        }
+
+        is.close();
     }
 }
