@@ -1,4 +1,4 @@
-package File._4_byte_stream;
+package IO_stream._4_byte_stream;
 
 import java.io.File;
 import java.io.FileInputStream;

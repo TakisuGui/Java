@@ -1,4 +1,4 @@
-package File._2_method_of_file;
+package IO_stream._2_method_of_file;
 
 import java.io.File;
 

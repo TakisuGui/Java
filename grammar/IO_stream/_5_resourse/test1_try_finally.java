@@ -1,10 +1,10 @@
-package File._5_resourse;
+package IO_stream._5_resourse;
 
 // 若中间出现异常 会直接阶段 后续文件未关闭
 
 import java.io.*;
 
-public class test1 {
+public class test1_try_finally {
     public static void main(String[] args) throws FileNotFoundException {
         // 1、创建一个字节输入流管道与源文件接通
         InputStream is = new FileInputStream("D:/resource/meinv.png");
