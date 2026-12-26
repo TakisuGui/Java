@@ -1,0 +1,19 @@
+IO流的体系
+字节流
+  字节输入流                        字节输出流
+  [抽象类] InputStream               [抽象类] OutputStream
+  [实现类] FileInputStream           [实现类] FileOutputStream
+  [实现类] BufferedInputStream       [实现类] BufferedOutputStream
+                                    [实现类] PrintStream
+  [实现类] DataInputStream           [实现类] DataOutputStream
+  [实现类] ObjectInputStream         [实现类] ObjectOutputStream
+
+
+
+字符流
+  字符输入流                        字符输出流
+  [抽象类] Reader                    [抽象类] Writer
+  [实现类] FileReader                [实现类] FileWriter
+  [实现类] BufferedReader            [实现类] BufferedWriter
+  [实现类] InputStreamReader         [实现类] OutputStreamWriter
+                                    [实现类] PrintWriter

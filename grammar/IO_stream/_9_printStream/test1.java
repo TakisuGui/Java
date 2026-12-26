@@ -16,6 +16,7 @@ public class test1 {
             ps.println("我abc");
             ps.println(true);
             ps.println(99.5);
+            // 和sout 是同一个方法
         } catch (Exception e) {
             e.printStackTrace();
         }
