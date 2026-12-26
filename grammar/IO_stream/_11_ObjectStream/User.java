@@ -6,7 +6,7 @@ public class User implements Serializable /*序列化时 用该接口标记*/ {
     private String loginName;
     private String userName;
     private int age;
-    private String passWord;
+    private transient String  passWord;  // 不参与序列化
 
     public User() {
     }

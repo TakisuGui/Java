@@ -1,0 +1,44 @@
+<users>
+    <user id="1">
+        <name>张三</name>
+        <sex>男</sex>
+        <地址>光</地址>
+        <password>abc</password>
+        <data> 3 &lt; 2 &amp;&amp; 5 > 4 </data>
+        <data1>
+            <![CDATA[
+                3 < 2 && 5 > 4
+            ]]>
+        </data1>
+    </user>
+
+    <people>
+        1019
+    </people>
+
+
+    <user id="2">
+        <name>xia</name>
+        <sex>男</sex>
+        <地址>xiabeize</地址>
+        <password>12345</password>
+        <data> 3 &lt; 2 &amp;&amp; 5 > 4 </data>
+        <data1>
+            <![CDATA[
+                3 < 2 && 5 > 4
+            ]]>
+        </data1>
+
+    </user>
+
+<!--  注释
+&lt;      <    小于
+&gt;      >    大于
+&amp;     &    和号
+&apos;    '    单引号
+&quot;    "    引号
+
+CD+enter :  CDATA的数据区
+-->
+
+</users>
