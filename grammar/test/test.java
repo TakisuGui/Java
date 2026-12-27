@@ -1,5 +1,6 @@
 package test;
 
+import org.w3c.dom.Node;
 import org.w3c.dom.ls.LSException;
 import org.w3c.dom.ls.LSInput;
 
@@ -15,43 +16,28 @@ public class test {
 
 
 
- class ListNode {
+ class TreeNode {
      int val;
-     ListNode() {};
-     ListNode next;
-   ListNode(int val) { this.val = val; }
-     ListNode(int val, ListNode next) { this.val = val; this.next = next; }
+   TreeNode left;
+   TreeNode right;
+    TreeNode() {}
+   TreeNode(int val) { this.val = val; }
+  TreeNode(int val, TreeNode left, TreeNode right) {
+         this.val = val;
+        this.left = left;
+        this.right = right;
+    }
  }
 
-
 class Solution {
-    public ListNode partition(ListNode head, int x) {
-        ListNode largelist=new ListNode();
-        ListNode smalllist=new ListNode();
-        ListNode a=largelist,b=smalllist;
+    public TreeNode invertTree(TreeNode root) {
+        if(root==null) return null;
+        TreeNode left=root.left;
+        TreeNode right=root.right;
+        root.left=right; root.right=left;
+        if(root.left!=null) invertTree(root.left);
+        if(root.right!=null) invertTree(root.right);
 
-        if(head==null) return head;
-        ListNode p=head;
-        while (p!=null)
-        {
-            if(p.val<x)
-            {
-                ListNode cur=new ListNode(p.val);
-                b.next=cur;
-                b=cur;
-            }
-            else
-            {
-                ListNode cur=new ListNode(p.val);
-                a.next=cur;
-                a=cur;
-            }
-            p=p.next;
-        }
-
-
-
-        b.next=largelist.next;
-        return smalllist.next;
+        return root;
     }
 }

@@ -45,5 +45,9 @@ public class test {
         System.out.println(user.elementText("name"));
         System.out.println(user.elementText("地址"));
         System.out.println(user.elementText("password"));
+
+        Element data = user.element("data");
+        System.out.println(data.getText());
+        System.out.println(data.getTextTrim()); // 取出文本去除前后空格
     }
 }
