@@ -1,11 +1,4 @@
-package test;
-
-import org.w3c.dom.Node;
-import org.w3c.dom.ls.LSException;
-import org.w3c.dom.ls.LSInput;
-
-import java.util.*;
-
+package ZZZ_0000test;
 
 
 public class test {
