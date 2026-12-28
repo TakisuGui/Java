@@ -1,6 +1,13 @@
 package ZZZ_0000test;
 
 
+import org.w3c.dom.Node;
+
+import java.util.HashMap;
+import java.util.LinkedList;
+import java.util.Map;
+import java.util.Queue;
+
 public class test {
 
 }
@@ -22,15 +29,3 @@ public class test {
     }
  }
 
-class Solution {
-    public TreeNode invertTree(TreeNode root) {
-        if(root==null) return null;
-        TreeNode left=root.left;
-        TreeNode right=root.right;
-        root.left=right; root.right=left;
-        if(root.left!=null) invertTree(root.left);
-        if(root.right!=null) invertTree(root.right);
-
-        return root;
-    }
-}
