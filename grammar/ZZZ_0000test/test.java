@@ -27,5 +27,31 @@ public class test {
         this.left = left;
         this.right = right;
     }
+
+
  }
 
+class Solution {
+    public int maxPathSum(TreeNode root) {
+        dfs(root);
+        return ans;
+    }
+
+    int get_max(TreeNode root) // 子路径最大值(包括自己)
+    {
+        if(root==null) return 0;
+        int left=get_max(root.left);
+        int right=get_max(root.right);
+        return root.val+Math.max(left,right);
+    }
+
+    void dfs(TreeNode root)
+    {
+        if(root==null) return;
+        ans=Math.max(ans,get_max(root.left)+get_max((root.right))+root.val);
+        dfs(root.left);
+        dfs(root.right);
+    }
+
+    int ans=-Integer.MIN_VALUE;
+}
