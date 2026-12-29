@@ -21,6 +21,5 @@ public class test3_Executors {
         System.out.println(F4.get());
     }
 }
-
 // 计算密集型的任务：核心线程数量 = CPU的核数 + 1
 // IO密集型的任务：核心线程数量 = CPU核数 * 2
