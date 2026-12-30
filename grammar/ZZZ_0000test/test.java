@@ -1,12 +1,7 @@
 package ZZZ_0000test;
 
 
-import org.w3c.dom.Node;
-
-import java.util.HashMap;
-import java.util.LinkedList;
-import java.util.Map;
-import java.util.Queue;
+import java.util.*;
 
 public class test {
 
@@ -31,27 +26,29 @@ public class test {
 
  }
 
+
 class Solution {
-    public int maxPathSum(TreeNode root) {
-        dfs(root);
-        return ans;
-    }
 
-    int get_max(TreeNode root) // 子路径最大值(包括自己)
-    {
-        if(root==null) return 0;
-        int left=get_max(root.left);
-        int right=get_max(root.right);
-        return root.val+Math.max(left,right);
-    }
+    public List<Integer> rightSideView(TreeNode root) {
+        List<Integer> list=new ArrayList<>();
+        if(root==null) return list;
 
-    void dfs(TreeNode root)
-    {
-        if(root==null) return;
-        ans=Math.max(ans,get_max(root.left)+get_max((root.right))+root.val);
-        dfs(root.left);
-        dfs(root.right);
-    }
+        Queue<TreeNode> q=new LinkedList<>();
+        q.offer(root); list.add(root.val);
 
-    int ans=-Integer.MIN_VALUE;
+        while (!q.isEmpty())
+        {
+            int size=q.size();
+            for(int i=0;i<size;i++)
+            {
+                TreeNode Pop=q.poll();
+                if(i==size-1) list.add(Pop.val);
+
+                if(Pop.left!=null) q.offer(Pop.left);
+                if(Pop.right!=null) q.offer(Pop.right);
+            }
+        }
+
+        return list;
+    }
 }
