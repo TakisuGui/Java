@@ -1,4 +1,4 @@
-package network_communication;
+package network_communication._1_InetAddress;
 
 import java.net.InetAddress;
 
