@@ -1,12 +1,11 @@
 package network_communication._5_tcp2;
 
 import java.io.DataInputStream;
-import java.io.IOException;
 import java.io.InputStream;
 import java.net.ServerSocket;
 import java.net.Socket;
 
-public class Servse {
+public class Server {
     public static void main(String[] args) throws Exception {
         // 1、创建ServerSocket的对象，同时为服务端注册端口。
         ServerSocket serverSocket = new ServerSocket(8888);
