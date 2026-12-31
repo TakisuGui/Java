@@ -29,26 +29,28 @@ public class test {
 
 class Solution {
 
-    public List<Integer> rightSideView(TreeNode root) {
-        List<Integer> list=new ArrayList<>();
-        if(root==null) return list;
+    List<Integer> list=new ArrayList<>();
 
-        Queue<TreeNode> q=new LinkedList<>();
-        q.offer(root); list.add(root.val);
+    public int getMinimumDifference(TreeNode root) {
 
-        while (!q.isEmpty())
+        int ans=Integer.MAX_VALUE;
+        order(root);
+
+        for(int i=0;i<list.size()-1;i++)
         {
-            int size=q.size();
-            for(int i=0;i<size;i++)
-            {
-                TreeNode Pop=q.poll();
-                if(i==size-1) list.add(Pop.val);
-
-                if(Pop.left!=null) q.offer(Pop.left);
-                if(Pop.right!=null) q.offer(Pop.right);
-            }
+            ans=Math.min(ans,Math.abs(list.get(i+1)-list.get(i)));
         }
 
-        return list;
+        return ans;
     }
+
+    void order(TreeNode root)
+    {
+        if(root==null) return;
+        order(root.left);
+        list.add(root.val);
+        order(root.right);
+    }
+
+
 }
